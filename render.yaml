@@ -1,0 +1,44 @@
+services:
+  - type: web
+    name: mandeepa-n8n
+    env: docker
+    plan: free
+    autoDeploy: true
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: N8N_BASIC_AUTH_ACTIVE
+        value: "true"
+      - key: N8N_BASIC_AUTH_USER
+        value: "Mandeepa"
+      - key: N8N_BASIC_AUTH_PASSWORD
+        value: "Mann@123"
+      - key: WEBHOOK_URL
+        value: "https://mandeepa.onrender.com/"
+      - key: N8N_PORT
+        value: "5678"
+      - key: N8N_PROTOCOL
+        value: "https"
+      - key: GENERIC_TIMEZONE
+        value: "Asia/Kolkata"
+
+      - key: DB_TYPE
+        value: postgresdb
+      - key: DB_POSTGRESDB_HOST
+        value: "ep-empty-waterfall-a1ja0lc3-pooler.ap-southeast-1.aws.neon.tech"
+      - key: DB_POSTGRESDB_PORT
+        value: "5432"
+      - key: DB_POSTGRESDB_DATABASE
+        value: "neondb"
+      - key: DB_POSTGRESDB_USER
+        value: "neondb_owner"
+      - key: DB_POSTGRESDB_PASSWORD
+        value: "npg_ZTm9hJpyGg1o"
+      - key: DB_POSTGRESDB_SSL_REJECT_UNAUTHORIZED
+        value: "false"
+      - key: DB_POSTGRESDB_SSL_MODE
+        value: "require"
+      - key: DB_POSTGRESDB_CONNECTION_TIMEOUT
+        value: "60000"
+
+      - key: N8N_ENCRYPTION_KEY
+        value: "b49e09afb2b4d400c46622cf24260ee0"
